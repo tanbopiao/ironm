@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
 
 # 后端：静态检查门禁。运行期重依赖（av / sherpa-onnx / mirobody）不在本 job 安装，
 # 端到端与语音/视频/姿势链路回归由维护者本地或外部评测仓 mirobody-env 覆盖；测试不随仓库分发，口径见维护者说明。
